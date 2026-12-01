@@ -48,7 +48,7 @@
 			cursed: 0,
 			notuck: 1,
 			location: 0,
-			iconFile: "moriya_shrine.png",
+			iconFile: "moriya-shrine.png",
 			accIcon: 0,
 			outfitSecondary: ["upper", "moriya shrine robes"]
 		}

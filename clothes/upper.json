@@ -49,7 +49,7 @@
 		breast_img: 1,
 		has_collar: 0,
 		location: 0,
-		iconFile: "moriya_shrine.png",
+		iconFile: "moriya-shrine.png",
 		accIcon: 0,
         outfitPrimary: {lower:"moriya shrine skirt"},
 		mainImage: 1,

@@ -1,6 +1,6 @@
 {
   "name": "BunnyTransformation",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "styleFileList": [],
   "scriptFileList": [],
   "tweeFileList": [
@@ -35,17 +35,17 @@
     "img/clothes/upper/moriya shrine robes/right_cover.png",
     "img/clothes/upper/moriya shrine robes/tattered.png",
     "img/clothes/upper/moriya shrine robes/torn.png",
-    "img/misc/icon/clothes/carrot_pin.png",
-    "img/misc/icon/clothes/frog_pin.png",
+    "img/misc/icon/clothes/carrot-pin.png",
+    "img/misc/icon/clothes/frog-pin.png",
     "img/misc/icon/clothes/gohei.png",
     "img/misc/icon/clothes/harness.png",
-    "img/misc/icon/clothes/moriya_shrine.png",
+    "img/misc/icon/clothes/moriya-shrine.png",
     "img/misc/icon/furniture/bunplushie.png",
     "img/misc/icon/furniture/shelf.png",
     "img/misc/icon/furniture/tfplushes.png",
     "img/misc/icon/tending/clover.png",
-    "img/misc/icon/tf_bun_acc.png",
-    "img/misc/icon/tf_bunny.png",
+    "img/misc/icon/tf-bun-acc.png",
+    "img/misc/icon/tf-bunny.png",
     "img/sex/doggy/body/transformations/bunny/ears.png",
     "img/sex/doggy/body/transformations/bunny/ears/back-default.png",
     "img/sex/doggy/body/transformations/bunny/ears/front-default.png",
@@ -102,7 +102,7 @@
         {
           "passage": "Widgets Icon Img",
           "findString": "<<case \"bird\" \"harpy\">>",
-          "replace": "<<case \"bunny\">>\n\t\t\t<<set $_hairIcon = 'tf_bunny.png'>>\n\t\t\t<<set $_frontIcon = 'tf_bun_acc.png'>>\n\t\t<<case \"bird\" \"harpy\">>"
+          "replace": "<<case \"bunny\">>\n\t\t\t<<set $_hairIcon = 'tf-bunny.png'>>\n\t\t\t<<set $_frontIcon = 'tf-bun-acc.png'>>\n\t\t<<case \"bird\" \"harpy\">>"
         },
         {
           "passage": "Widgets Text",

@@ -29,7 +29,7 @@
         back_img: 0,
         cursed: 0,
         location: 0,
-        iconFile: "carrot_pin.png",
+        iconFile: "carrot-pin.png",
         accIcon: "carrot_pin_acc.png"
     },
     {
@@ -62,7 +62,7 @@
         back_img: 0,
         cursed: 0,
         location: 0,
-        iconFile: "frog_pin.png",
+        iconFile: "frog-pin.png",
         accIcon: "frog_pin_acc.png"
     }
 ]
