@@ -419,6 +419,16 @@
             "to": "\t\t\t\t{ name: \"chase\", tfRequired: 4 },\n\t\t\t],\n\t\t},\n\t\t{\n\t\t\tname: \"bunny\",\n\t\t\tget level() {\n\t\t\t\treturn V.bunny || 0;\n\t\t\t},\n\t\t\tget build() {\n\t\t\t\treturn V.bunnybuild || 0;\n\t\t\t},\n\t\t\ttype: \"physicalTransform\",\n\t\t\tparts: [\n\t\t\t\t{ name: \"ears\", tfRequired: 4 },\n\t\t\t\t{ name: \"tail\", tfRequired: 6 },\n\t\t\t],\n\t\t\ttraits: [\n\t\t\t\t{ name: \"strongFeet\", tfRequired: 2 },\n\t\t\t\t{ name: \"preyAnimal\", tfRequired: 6 },\n\t\t\t],\n\t\t},\n"
           },
           {
+            "fileName": "ingame.js",
+            "from": "\t\tcase \"danceskill\":\n",
+            "to": "\t\tcase \"danceskill\":\n\t\t\tif (![\"disabled\", \"hidden\", undefined].includes(V.transformationParts.traits.strongFeet)) result = Math.floor(result * 1.15);\n"
+          },
+          {
+            "fileName": "ingame.js",
+            "from": "if (V.transformationParts.traits.chase !== \"disabled\") result = Math.floor(result * 1.1);",
+            "to": "if (V.transformationParts.traits.chase !== \"disabled\") result = Math.floor(result * 1.1);\n\t\t\tif (![\"disabled\", \"hidden\", undefined].includes(V.transformationParts.traits.strongFeet)) result = Math.floor(result * 1.15);"
+          },
+          {
             "fileName": "widgets.js",
             "from": "\tattractiveness += Math.round(transformationBonus);",
             "to": "\tif (V.bunny >= 6) transformationBonus += 500 - 200 * (partsHidden(\"bunny\", [\"ears\", \"tail\"]) / 2);\n\tattractiveness += Math.round(transformationBonus);"
