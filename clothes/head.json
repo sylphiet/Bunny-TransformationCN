@@ -2,6 +2,7 @@
     {
         index: 1,
         name: "carrot pin",
+        slot: "head",
         name_cap: "Carrot pin",
         cn_name_cap: "胡萝卜发卡",
         variable: "carrotpin",
@@ -34,6 +35,7 @@
     {
         index: 2,
         name: "frog pin",
+        slot: "head",
         name_cap: "frog pin",
         cn_name_cap: "青蛙发饰",
         variable: "frogpin",

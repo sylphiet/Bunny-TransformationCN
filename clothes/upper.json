@@ -4,6 +4,7 @@
 	{
         index: 1,
 		name: "moriya shrine robes",
+		slot: "upper",
 		name_cap: "moriya shrine robes",
 		cn_name_cap: "守矢巫女服",
 		variable: "moriya shrine robes",

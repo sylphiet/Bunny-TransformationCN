@@ -2,6 +2,7 @@
     {
 			index: 1,
 			name: "moriya shrine skirt",
+			slot: "lower",
 			name_cap: "moriya shrine skirt",
             cn_name_cap: "守矢巫女裙",
     		variable: "moriya shrine skirt",

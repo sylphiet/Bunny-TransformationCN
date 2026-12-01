@@ -2,6 +2,7 @@
 		{
 		index: 1,
 		name: "harness",
+		slot: "neck",
 		name_cap: "Harness",
         cn_name_cap: "马具",
 		variable: "harness",
@@ -56,6 +57,7 @@
 	{
 		index: 2,
 		name: "harness with leash",
+		slot: "neck",
 		name_cap: "Harness with leash",
         cn_name_cap: "带皮带的马具",
 		variable: "harnessleash",

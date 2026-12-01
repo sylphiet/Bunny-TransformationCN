@@ -1,7 +1,5 @@
 <div class='tf-bunny'>
 			    <<if $bunny gt 1>>
-					__兔兔__
-					<br>
 					<<if _bunny.ears isnot "disabled">>
 					<div class='tf-part-item'>
 					耳朵:
@@ -24,6 +22,6 @@
 			<</if>>
 			<br>
 		<</if>>
-			
+
 			</div>
 			<<set $_chimeraOptions to {

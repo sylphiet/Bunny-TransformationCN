@@ -2,6 +2,7 @@
   {
         index: 1,
 		name: "gohei",
+		slot: "handheld",
 		name_cap: "gohei",
 		cn_name_cap: "御币",
 		variable: "gohei",
